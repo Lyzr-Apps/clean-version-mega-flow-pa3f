@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Report Content",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "clean_draft_agent",
+      "type": "Agent",
+      "label": "Clean Draft Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Polished Report",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "clean_draft_agent"
+    },
+    {
+      "source": "clean_draft_agent",
+      "target": "output_node"
+    }
+  ]
+}

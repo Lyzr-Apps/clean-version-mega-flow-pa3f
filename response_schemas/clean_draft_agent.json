@@ -1,0 +1,43 @@
+{
+  "agent_id": "69a0e25f9062382d494cb253",
+  "agent_name": "Clean Draft Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "cleaned_report": {
+        "type": "string",
+        "description": "The full polished/cleaned version of the document"
+      },
+      "cleanup_summary": {
+        "type": "string",
+        "description": "Brief summary of changes made"
+      },
+      "word_count_original": {
+        "type": "number",
+        "description": "Estimated word count of original input"
+      },
+      "word_count_cleaned": {
+        "type": "number",
+        "description": "Word count of cleaned output"
+      },
+      "readability_improvements": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "description": "List of key improvements made"
+      }
+    },
+    "required": [
+      "cleaned_report",
+      "cleanup_summary",
+      "word_count_original",
+      "word_count_cleaned",
+      "readability_improvements"
+    ],
+    "additionalProperties": false
+  }
+}

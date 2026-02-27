@@ -1,0 +1,34 @@
+{
+  "agent_name": "Clean Draft Agent",
+  "agent_id": "69a0e25f9062382d494cb253",
+  "description": "Takes revision-heavy report content from the user, removes tracked-change artifacts, eliminates redundancy, improves sentence clarity and readability, restructures for logical flow, and produces a polished clean version while preserving the original meaning and intent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "cleaned_report": "string",
+    "cleanup_summary": "string",
+    "word_count_original": "number",
+    "word_count_cleaned": "number",
+    "readability_improvements": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "cleaned_report": "The full polished/cleaned version of the document",
+    "cleanup_summary": "Brief summary of changes made",
+    "word_count_original": 0,
+    "word_count_cleaned": 0,
+    "readability_improvements": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

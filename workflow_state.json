@@ -1,0 +1,16 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a0e25f9062382d494cb253",
+      "agent_name": "Clean Draft Agent",
+      "node_id": "clean_draft_agent",
+      "agent_type": "json",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95
+    }
+  ],
+  "rag_ids": [],
+  "schedules": []
+}
